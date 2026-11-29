@@ -1,1 +1,1 @@
- Ollie's Friend, Daisy!
+Ollie the Cat and His Friend Daisy!
